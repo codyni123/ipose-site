@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ipose — the posing and framing coach for iPhone</title>
-<meta name="description" content="ipose is a posing coach and a framing coach in one camera. Pick a pose, hand over your phone, and ipose tells the photographer where to stand, how high to hold it and when to shoot. Then it picks your best shot. Free on iPhone and iPad.">
+<title>ipose: the camera that coaches whoever takes your photo</title>
+<meta name="description" content="Pick a pose and hand someone your phone. ipose tells them where to stand and how high to hold it, then takes the shot when it’s right. Free for iPhone and iPad.">
 <link rel="canonical" href="https://codyni123.github.io/ipose-site/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="google-site-verification" content="oafJCFS9U90hpJDKuoxjxOjslEniVMPrDxLKtAmcN_E">
@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/touch-icon.png">
-<meta property="og:title" content="ipose — get the photo you wanted">
-<meta property="og:description" content="A posing coach and a framing coach in one camera. Pick a pose, hand over your phone, and ipose directs the shot.">
+<meta property="og:title" content="ipose: same you, better angle">
+<meta property="og:description" content="Pick a pose and hand someone your phone. ipose tells them how to take your photo.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://codyni123.github.io/ipose-site/">
 <meta property="og:image" content="https://codyni123.github.io/ipose-site/img/og.png">
@@ -22,7 +22,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://codyni123.github.io/ipose-site/img/og.png">
+<link rel="preload" as="image" href="img/film/poster.webp">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,107 +39,355 @@
     },
     {
       "@type": "MobileApplication",
+      "@id": "https://codyni123.github.io/ipose-site/#app",
       "name": "ipose: pose & photo coach",
+      "alternateName": "ipose",
       "operatingSystem": "iOS 27 or later",
       "applicationCategory": "PhotographyApplication",
-      "description": "A posing coach and a framing coach in one camera. 178 poses drawn as real people, 38 framings, a camera that tells the photographer what to fix one step at a time, and a picker that finds your best shot. Everything runs on the device.",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "A camera that coaches the person taking your photo: where to stand, how high to hold the phone and when it’s right, one instruction at a time. With poses drawn as real people, framings to line up, and a picker that finds your best shot. Everything runs on the device.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
       "image": "https://codyni123.github.io/ipose-site/img/app-icon-512.png",
-      "url": "https://codyni123.github.io/ipose-site/"
+      "screenshot": [
+        "https://codyni123.github.io/ipose-site/img/shots/home.webp",
+        "https://codyni123.github.io/ipose-site/img/shots/poses.webp",
+        "https://codyni123.github.io/ipose-site/img/shots/pose-card.webp",
+        "https://codyni123.github.io/ipose-site/img/shots/framings.webp"
+      ],
+      "url": "https://codyni123.github.io/ipose-site/",
+      "installUrl": "https://apps.apple.com/app/id6818018078",
+      "downloadUrl": "https://apps.apple.com/app/id6818018078",
+      "sameAs": [
+        "https://apps.apple.com/app/id6818018078"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://codyni123.github.io/ipose-site/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is ipose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A camera app that coaches the person taking your photo. You pick a pose, hand your phone over, and ipose tells them where to stand, how high to hold it and when it’s right, one short instruction at a time. When the framing and the pose line up, it takes the shot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is ipose free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The framing coach and auto capture are free forever, along with 43 poses, 16 framings and 3 photo picks a day. ipose Pro is an optional yearly or monthly subscription that opens everything else, and the yearly plan starts with a free week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the person taking the photo need the app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. They use your phone. You pick the pose, hand it over, and the camera tells them what to do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use it on my own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Flip to the front camera, or prop the phone up and use the timer. Auto capture still waits for the pose and the framing to line up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ipose upload my photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Pose matching, framing and photo picking all run on your device. ipose has no servers and no account, so your photos stay with you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I copy a photo I’ve seen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose the photo, and ipose reads its pose and traces its framing on your device, so you can line up the same shot where you’re standing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which devices does it run on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone, iPad and iPhone Duo, running iOS 27 or later. There’s no Android version."
+          }
+        }
+      ]
     }
   ]
 }
 </script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="favicon.svg" alt="" width="32" height="32">ipose</a>
-    <nav class="nav" aria-label="Main">
+<nav class="nav" aria-label="Main">
+  <div class="shell">
+    <a class="brand" href="./" aria-label="ipose home"><img src="favicon.svg" alt="" width="30" height="30"><b>ipose</b></a>
+    <div class="links">
+      <a class="wide" href="#how-it-works">How it works</a>
       <a href="support/">Support</a>
-      <a href="privacy/">Privacy</a>
-    </nav>
+      <a class="get" href="https://apps.apple.com/app/id6818018078">Get the app</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<header class="hero" data-step="2" data-turn="0">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="shell">
+    <div class="hero-copy">
+      <h1 class="eyebrow">A posing and framing coach for iPhone</h1>
+      <p class="statement">Same you.<br><span>Better angle.</span></p>
+      <p class="tagline">Pick a pose and hand someone your phone. ipose tells them where to stand and how high to hold it, then takes the shot when it’s right.</p>
+      <div class="hero-ctas">
+        <a class="appstore" href="https://apps.apple.com/app/id6818018078" aria-label="Download ipose on the App Store"><img src="img/appstore-badge.svg" alt="Download on the App Store" width="168" height="56"></a>
+        <a class="alt" href="#how-it-works">See how it works</a>
+      </div>
+      <p class="under-badge">Free · iPhone, iPad and iPhone Duo · No account</p>
+    </div>
+
+    <div class="hero-stage" role="img" aria-label="The ipose camera at work. A photo starts from too high; ipose says lower the phone to waist height, then step back about one step. The outline around the person turns green and the photo is taken.">
+      <div class="float pick" aria-hidden="true">
+        <div class="turn"><picture><source srcset="img/poses/hair-touch-d.webp" media="(prefers-color-scheme: dark)" width="163" height="480"><img src="img/poses/hair-touch-l.webp" alt="" width="236" height="480"></picture><span>Hair Touch</span></div>
+        <div class="turn"><picture><source srcset="img/poses/coffee-break-d.webp" media="(prefers-color-scheme: dark)" width="136" height="480"><img src="img/poses/coffee-break-l.webp" alt="" width="219" height="480"></picture><span>Coffee Break</span></div>
+        <div class="turn"><picture><source srcset="img/poses/arm-around-walk-d.webp" media="(prefers-color-scheme: dark)" width="244" height="480"><img src="img/poses/arm-around-walk-l.webp" alt="" width="332" height="480"></picture><span>Arm Around</span></div>
+      </div>
+      <div class="device">
+        <div class="camera" aria-hidden="true">
+          <img src="img/film/camera.webp" alt="" width="760" height="1651">
+          <div class="picture">
+            <video src="img/film/coach.mp4" poster="img/film/poster.webp" width="780" height="1040" muted loop playsinline preload="metadata" tabindex="-1"></video>
+            <div class="says">
+              <div><b>Lower the phone</b>To waist height</div>
+              <div><b>Step back</b>About one step</div>
+              <div class="got"><b>Got it</b>Photo taken</div>
+            </div>
+            <div class="zoom"><span>.5</span><b>1×</b><span>2</span><span>4</span><span>8</span></div>
+          </div>
+          <div class="shutter"></div>
+        </div>
+      </div>
+      <div class="float say" aria-hidden="true">
+        <q class="turn">Tilt your head toward that hand</q>
+        <q class="turn">Laugh at something, anything</q>
+        <q class="turn">Look at each other and talk</q>
+      </div>
+    </div>
   </div>
 </header>
 
-<main>
-  <section class="hero wrap">
-    <img class="icon" src="img/app-icon-512.png" alt="The ipose app icon" width="96" height="96">
-    <h1>Get the photo<br><span>you wanted.</span></h1>
-    <p class="lede">ipose is a posing coach and a framing coach in one camera. Pick a pose, hand your phone to whoever is taking the photo, and ipose tells them where to stand, how high to hold it and when to shoot.</p>
-    <div class="get">
-      <img src="img/appstore-badge.svg" alt="Download on the App Store" width="156" height="52">
-      <small>Coming soon to the App Store, for iPhone and iPad.</small>
+<div class="lineup">
+  <div class="lineup-rail" tabindex="0" role="group" aria-label="Some of the poses in ipose">
+    <figure class="rv"><picture><source srcset="img/poses/hands-in-hair-d.webp" media="(prefers-color-scheme: dark)" width="168" height="480"><img src="img/poses/hands-in-hair-l.webp" alt="" width="232" height="480" loading="lazy"></picture><figcaption>Hands in Hair</figcaption></figure>
+    <figure class="rv"><picture><source srcset="img/poses/pockets-d.webp" media="(prefers-color-scheme: dark)" width="171" height="480"><img src="img/poses/pockets-l.webp" alt="" width="233" height="480" loading="lazy"></picture><figcaption>Pockets</figcaption></figure>
+    <figure class="rv"><picture><source srcset="img/poses/hand-in-hand-d.webp" media="(prefers-color-scheme: dark)" width="298" height="480"><img src="img/poses/hand-in-hand-l.webp" alt="" width="379" height="480" loading="lazy"></picture><figcaption>Hand in Hand</figcaption></figure>
+    <figure class="rv"><picture><source srcset="img/poses/hat-hold-d.webp" media="(prefers-color-scheme: dark)" width="213" height="480"><img src="img/poses/hat-hold-l.webp" alt="" width="269" height="480" loading="lazy"></picture><figcaption>Hat Hold</figcaption></figure>
+    <figure class="rv"><picture><source srcset="img/poses/over-the-shoulder-d.webp" media="(prefers-color-scheme: dark)" width="117" height="480"><img src="img/poses/over-the-shoulder-l.webp" alt="" width="229" height="480" loading="lazy"></picture><figcaption>Over the Shoulder</figcaption></figure>
+    <figure class="rv"><picture><source srcset="img/poses/high-five-d.webp" media="(prefers-color-scheme: dark)" width="283" height="480"><img src="img/poses/high-five-l.webp" alt="" width="366" height="480" loading="lazy"></picture><figcaption>High Five</figcaption></figure>
+    <figure class="rv"><picture><source srcset="img/poses/power-stance-d.webp" media="(prefers-color-scheme: dark)" width="213" height="480"><img src="img/poses/power-stance-l.webp" alt="" width="288" height="480" loading="lazy"></picture><figcaption>Power Stance</figcaption></figure>
+    <figure class="rv"><picture><source srcset="img/poses/flower-bouquet-d.webp" media="(prefers-color-scheme: dark)" width="106" height="480"><img src="img/poses/flower-bouquet-l.webp" alt="" width="241" height="480" loading="lazy"></picture><figcaption>Bouquet</figcaption></figure>
+  </div>
+  <p class="lineup-caption">Poses for one person, two or a group. Turn the figure to see each one from any side.</p>
+</div>
+
+<section class="block" id="how-it-works">
+  <div class="shell">
+    <p class="eyebrow rv">The coach</p>
+    <h2 class="headline rv">You pose. <span>ipose does the explaining.</span></h2>
+    <p class="subhead rv">“A bit to the left. No, my left.” Whoever has your phone can read what to do in the picture instead.</p>
+
+    <div class="tiles">
+      <div class="tile rv">
+        <div class="scene scene-steps" aria-hidden="true">
+          <div class="chip"><svg viewBox="0 0 24 24"><path d="M12 4v16M5 13l7 7 7-7"/></svg><span><b>Lower the phone</b>To waist height</span></div>
+          <div class="chip"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span><b>Step back</b>About one step</span></div>
+          <div class="chip right"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Got it</b>Photo taken</span></div>
+        </div>
+        <h3>One thing at a time</h3>
+        <p>ipose asks for one fix and says how much: lower the phone to waist height, step back about one step. When that’s done, it moves to the next.</p>
+      </div>
+
+      <div class="tile rv d1">
+        <div class="scene scene-say" aria-hidden="true">
+          <picture><source srcset="img/poses/weight-shift-d.webp" media="(prefers-color-scheme: dark)" width="154" height="480"><img src="img/poses/weight-shift-l.webp" alt="" width="229" height="480" loading="lazy"></picture>
+          <q>Weight on your back leg</q>
+          <q>One hand in your pocket</q>
+          <q>Chin slightly down</q>
+        </div>
+        <h3>The words to say</h3>
+        <p>Each pose comes with three short lines to read out loud, so you know what to do with your hands.</p>
+      </div>
+
+      <div class="tile rv">
+        <div class="scene" aria-hidden="true">
+          <div class="finder"><picture><source srcset="img/poses/mid-stride-d.webp" media="(prefers-color-scheme: dark)" width="126" height="480"><img src="img/poses/mid-stride-l.webp" alt="" width="251" height="480" loading="lazy"></picture><i class="head"></i><i class="feet"></i><span class="head">Top of head</span><span class="feet">Feet</span></div>
+        </div>
+        <h3>Two marks to line up</h3>
+        <p>One mark for the top of the head, one for where the photo ends. Both turn green when they’re lined up. There are framings for beaches, city streets and café tables.</p>
+      </div>
+
+      <div class="tile rv d1">
+        <div class="scene scene-pick" aria-hidden="true">
+          <div class="burst"><picture><source srcset="img/poses/peace-d.webp" media="(prefers-color-scheme: dark)" width="123" height="480"><img src="img/poses/peace-l.webp" alt="" width="228" height="480" loading="lazy"></picture></div>
+          <div class="burst best"><picture><source srcset="img/poses/laugh-lean-d.webp" media="(prefers-color-scheme: dark)" width="152" height="480"><img src="img/poses/laugh-lean-l.webp" alt="" width="219" height="480" loading="lazy"></picture><svg class="tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <div class="burst"><picture><source srcset="img/poses/arms-crossed-d.webp" media="(prefers-color-scheme: dark)" width="137" height="480"><img src="img/poses/arms-crossed-l.webp" alt="" width="203" height="480" loading="lazy"></picture></div>
+        </div>
+        <h3>Your best shot, picked</h3>
+        <p>Took fifteen of the same thing? The Photos tab suggests the keeper by focus, light and open eyes, and tells you why. Nothing is deleted until you confirm.</p>
+      </div>
     </div>
-  </section>
-
-  <div class="screens" aria-hidden="true">
-    <div class="screen"><img src="img/shots/poses.jpg" alt="" width="600" height="1304" loading="lazy"></div>
-    <div class="screen"><img src="img/shots/camera.jpg" alt="" width="600" height="1304"></div>
-    <div class="screen"><img src="img/shots/pose.jpg" alt="" width="600" height="1304" loading="lazy"></div>
   </div>
+</section>
 
-  <div class="wrap features">
-    <section class="feature">
-      <div>
-        <h2>Never wonder what to do <span>with your hands.</span></h2>
-        <p>178 poses drawn as real people, for one, two or a whole group: standing, sitting, walking, leaning on a wall, with a coffee or a jacket. Each comes with three simple lines to say, like “Put your weight on your back leg.”</p>
-      </div>
-      <div class="screen"><img src="img/shots/poses.jpg" alt="The Poses tab: a grid of trending poses drawn as real people" width="600" height="1304" loading="lazy"></div>
-    </section>
-
-    <section class="feature dark flip">
-      <div>
-        <h2>It was never you. <span>It was the angle.</span></h2>
-        <p>A phone held too high and tipped down shrinks anyone. ipose tells whoever is holding it what to fix, one step at a time, written into the picture: the lens, how far, how high, level. When it all lines up, it takes the shot.</p>
-      </div>
-      <div class="screen"><img src="img/shots/camera.jpg" alt="The camera coaching the photographer: step closer, about one step" width="600" height="1304" loading="lazy"></div>
-    </section>
-
-    <section class="feature">
-      <div>
-        <h2>Know exactly <span>what to tell them.</span></h2>
-        <p>Every pose comes with three short lines for the person in the photo, and how the coach frames it: which lens, how high to hold the phone, where they stand. Turn the figure to see the pose from any side.</p>
-      </div>
-      <div class="screen"><img src="img/shots/pose.jpg" alt="A pose card: the pose from any side, what to tell them and how the coach frames it" width="600" height="1304" loading="lazy"></div>
-    </section>
-
-    <section class="feature flip">
-      <div>
-        <h2>Pick the framing. <span>They line it up.</span></h2>
-        <p>38 framings for the beach, a café table, a city street and more. Two marks along the edge of the camera show where the head goes and where the photo ends, and turn green when it’s right.</p>
-      </div>
-      <div class="screen"><img src="img/shots/framings.jpg" alt="The Framings page: head to toe, long legs, knees up and more" width="600" height="1304" loading="lazy"></div>
-    </section>
-
-    <section class="band">
-      <h2>Your best shot, <span>picked for you.</span></h2>
-      <p>Photos goes through the bursts of look-alike shots and picks the keeper: sharp, well lit, eyes open, nobody looking away. It tells you why, then helps you clear out the rest, always with your review first.</p>
-    </section>
-
-    <section class="band">
-      <h2>Private by design. <span>Nothing leaves your phone.</span></h2>
-      <p>Pose matching, framing and photo picking all run on your iPhone or iPad. There’s no account to make and no server to send anything to.</p>
-      <ul class="facts">
-        <li>No account</li>
-        <li>No ads</li>
-        <li>No tracking</li>
-        <li>Nothing uploaded</li>
-        <li>On-device AI</li>
-      </ul>
-    </section>
+<section class="angle">
+  <div class="shell">
+    <div>
+      <p class="eyebrow rv">The angle</p>
+      <h2 class="headline rv">It was never you. <span>It was the angle.</span></h2>
+      <p class="subhead rv">Hold a phone too high and tip it down, and heads look big, legs look short and the floor takes over. These are the same two people in the same pose. Only the phone moved.</p>
+    </div>
+    <div class="pair rv d1">
+      <figure>
+        <div class="shot"><img src="img/film/too-high.webp" alt="A couple photographed from above their heads: big heads, short legs, a lot of floor." width="780" height="1040" loading="lazy"><svg viewBox="0 0 300 400" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M2 44V20Q2 2 20 2H44M256 2H280Q298 2 298 20V44M298 356V380Q298 398 280 398H256M44 398H20Q2 398 2 380V356"/></svg></div>
+        <figcaption><b>Too high</b>Over their heads, tipped down</figcaption>
+      </figure>
+      <figure class="good">
+        <div class="shot"><img src="img/film/just-right.webp" alt="The same couple from waist height, one step further back: natural proportions, head to toe." width="780" height="1040" loading="lazy"><svg viewBox="0 0 300 400" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M2 44V20Q2 2 20 2H44M256 2H280Q298 2 298 20V44M298 356V380Q298 398 280 398H256M44 398H20Q2 398 2 380V356"/></svg></div>
+        <figcaption><b>Just right</b>Waist height, one step back</figcaption>
+      </figure>
+    </div>
   </div>
+</section>
+
+<section class="block" id="inside-the-app">
+  <div class="shell">
+    <p class="eyebrow rv">The camera</p>
+    <h2 class="headline rv">Feels like the camera <span>you already know.</span></h2>
+    <p class="subhead rv">Zoom, flash, Portrait, night and the timer sit where the iPhone Camera app keeps them.</p>
+  </div>
+  <div class="screens" tabindex="0" role="group" aria-label="Screens from ipose">
+    <figure class="rv"><div class="device"><picture><source srcset="img/shots/home-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/shots/home.webp" alt="The ipose home screen, with a button to open the camera, then recreate a photo, shot lists, saved poses and trending poses." width="640" height="1391" loading="lazy"></picture></div><figcaption><b>Start here</b>Pick a pose, or just point the camera.</figcaption></figure>
+    <figure class="rv"><div class="device"><picture><source srcset="img/shots/poses-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/shots/poses.webp" alt="The Poses tab: framings by place, then a grid of trending poses drawn as real people." width="640" height="1391" loading="lazy"></picture></div><figcaption><b>Find a pose</b>Search, or browse by who’s in the photo.</figcaption></figure>
+    <figure class="rv"><div class="device"><picture><source srcset="img/shots/pose-card-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/shots/pose-card.webp" alt="The card for the Hands in Hair pose: three lines to tell the person, and how the coach frames it." width="640" height="1391" loading="lazy"></picture></div><figcaption><b>Know what to say</b>Three lines, plus the lens and the height.</figcaption></figure>
+    <figure class="rv"><div class="device"><picture><source srcset="img/shots/framings-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/shots/framings.webp" alt="The Framings page: head to toe, long legs, place above, knees up, waist up and close-up." width="640" height="1391" loading="lazy"></picture></div><figcaption><b>Pick the framing</b>Head to toe, waist up, or room for the view.</figcaption></figure>
+  </div>
+</section>
+
+<section class="block" id="getting-started">
+  <div class="shell">
+    <h2 class="headline rv">From “can you take our photo?” <span>to the good one.</span></h2>
+    <ol class="journey">
+      <li class="rv"><span class="n">1</span><div><h3>Pick a pose</h3><p>Standing, sitting, walking, leaning on a wall, holding a coffee. Or bring a photo you love and copy it.</p><div class="tags"><span>Solo</span><span>Couples</span><span>Groups</span><span>Props</span></div></div></li>
+      <li class="rv"><span class="n">2</span><div><h3>Hand over your phone</h3><p>To a friend, a parent or a stranger. The camera tells them what to do, and they don’t need the app.</p></div></li>
+      <li class="rv"><span class="n">3</span><div><h3>Let it take the shot</h3><p>The pose’s outline is drawn on you and turns green as you match it. When everything lines up, auto capture takes the photo, then keeps shooting.</p></div></li>
+      <li class="rv"><span class="n">4</span><div><h3>Keep the best one</h3><p>ipose suggests the keeper from each burst and helps you clear out the rest.</p></div></li>
+    </ol>
+
+    <div class="specs">
+      <div class="spec rv"><b>Nothing uploaded</b><span>Pose matching, framing and photo picking all run on your device.</span></div>
+      <div class="spec rv"><b>No account</b><span>Open it and start shooting. ipose has no ads and no tracking.</span></div>
+      <div class="spec rv"><b>iPhone, iPad, iPhone Duo</b><span>For iOS 27 or later. Open an iPhone Duo and the controls get their own half.</span></div>
+      <div class="spec rv"><b>The coach is free</b><span>Coaching and auto capture stay free, with 43 poses and 16 framings.</span></div>
+      <div class="spec rv"><b>ipose Pro</b><span>Opens every pose, framing and film look, with unlimited picks. The yearly plan starts with a free week.</span></div>
+      <div class="spec rv"><b>Family Sharing</b><span>One Pro subscription covers your family.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="questions">
+  <div class="shell">
+    <h2 class="headline rv">Before you download.</h2>
+    <div class="faq rv">
+      <details><summary>What is ipose?</summary><p>A camera app that coaches the person taking your photo. You pick a pose, hand your phone over, and ipose tells them where to stand, how high to hold it and when it’s right, one short instruction at a time. When the framing and the pose line up, it takes the shot.</p></details>
+      <details><summary>Is ipose free?</summary><p>Yes. The framing coach and auto capture are free forever, along with 43 poses, 16 framings and 3 photo picks a day. ipose Pro is an optional yearly or monthly subscription that opens everything else, and the yearly plan starts with a free week.</p></details>
+      <details><summary>Does the person taking the photo need the app?</summary><p>No. They use your phone. You pick the pose, hand it over, and the camera tells them what to do.</p></details>
+      <details><summary>Can I use it on my own?</summary><p>Yes. Flip to the front camera, or prop the phone up and use the timer. Auto capture still waits for the pose and the framing to line up.</p></details>
+      <details><summary>Does ipose upload my photos?</summary><p>No. Pose matching, framing and photo picking all run on your device. ipose has no servers and no account, so your photos stay with you.</p></details>
+      <details><summary>Can I copy a photo I’ve seen?</summary><p>Yes. Choose the photo, and ipose reads its pose and traces its framing on your device, so you can line up the same shot where you’re standing.</p></details>
+      <details><summary>Which devices does it run on?</summary><p>iPhone, iPad and iPhone Duo, running iOS 27 or later. There’s no Android version.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close-cta">
+  <div class="shell">
+    <div class="people rv" aria-hidden="true"><picture><source srcset="img/poses/hands-in-hair-d.webp" media="(prefers-color-scheme: dark)" width="168" height="480"><img src="img/poses/hands-in-hair-l.webp" alt="" width="232" height="480" loading="lazy"></picture><picture><source srcset="img/poses/hand-in-hand-d.webp" media="(prefers-color-scheme: dark)" width="298" height="480"><img src="img/poses/hand-in-hand-l.webp" alt="" width="379" height="480" loading="lazy"></picture><picture><source srcset="img/poses/coffee-break-d.webp" media="(prefers-color-scheme: dark)" width="136" height="480"><img src="img/poses/coffee-break-l.webp" alt="" width="219" height="480" loading="lazy"></picture></div>
+    <h2 class="rv">Get the photo you wanted.</h2>
+    <p class="sub rv">Next time someone offers to take your picture, hand them ipose.</p>
+    <div class="rv">
+      <a class="appstore" href="https://apps.apple.com/app/id6818018078" aria-label="Download ipose on the App Store"><img src="img/appstore-badge.svg" alt="Download on the App Store" width="168" height="56"></a>
+      <p class="under-badge">Free · iPhone, iPad and iPhone Duo · No account</p>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <span>© 2026 ipose</span>
+<footer>
+  <div class="shell">
+    <a class="brand" href="./" aria-label="ipose home"><img src="favicon.svg" alt="" width="30" height="30" loading="lazy"><b>ipose</b></a>
     <nav aria-label="Footer">
       <a href="support/">Support</a>
-      <a href="privacy/">Privacy policy</a>
+      <a href="privacy/">Privacy</a>
       <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
+      <a href="https://apps.apple.com/app/id6818018078">App Store</a>
     </nav>
+    <p class="copy">© 2026 ipose</p>
   </div>
 </footer>
+
+<script>
+(function () {
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Reveal on scroll. A rail's items appear together, so none are blank mid-swipe.
+  var els = document.querySelectorAll('.rv'), rails = '.lineup-rail, .screens';
+  if (still || !('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        (e.target.matches(rails) ? e.target.querySelectorAll('.rv') : [e.target]).forEach(function (el) { el.classList.add('in'); });
+        io.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function (el) { if (!el.closest(rails)) io.observe(el); });
+    document.querySelectorAll(rails).forEach(function (el) { io.observe(el); });
+  }
+
+  // The film: three people, six seconds each. The camera's words, the green and the statement
+  // follow its clock (the times are the film's own, scripts/storefilm in the app's repo).
+  // Until it plays, or if it can't, the page keeps the finished photo.
+  var hero = document.querySelector('.hero'), film = hero.querySelector('video');
+  if (still) return;
+  function follow() {
+    if (!film.paused) {
+      var t = film.currentTime % 6;
+      hero.dataset.turn = Math.min(2, Math.floor(film.currentTime / 6));
+      hero.dataset.step = t < 2.6 ? 0 : t < 3.9 ? 1 : 2;
+      hero.classList.add('coaching');
+      hero.classList.toggle('ready', t >= 3.9 && t < 5.6);
+    }
+    requestAnimationFrame(follow);
+  }
+  film.addEventListener('playing', follow, { once: true });
+  function play() { var p = film.play(); if (p) p.catch(function () {}); }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) { if (e[e.length - 1].isIntersecting) play(); else film.pause(); }).observe(film);
+  } else play();
+})();
+</script>
 </body>
 </html>

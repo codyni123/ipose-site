@@ -1,8 +1,9 @@
 # ipose-site
 
 Marketing, support and privacy site for the ipose iOS app (App Store Connect app 6818018078,
-source in the private `codyni123/ipose` repo). Plain HTML and CSS, no build step, no analytics,
-hosted on GitHub Pages from `main`.
+source in the private `codyni123/ipose` repo). Plain HTML and CSS, no build step,
+hosted on GitHub Pages from `main`. Every page carries the Google Analytics tag for the "iPose site"
+property (`G-VQZQWN9GX7`); copy it into the `<head>` of any new page.
 
 - Home: https://codyni123.github.io/ipose-site/ (App Store "Marketing URL")
 - Support: https://codyni123.github.io/ipose-site/support/ (App Store "Support URL")
@@ -43,6 +44,8 @@ uses absolute `/ipose-site/` paths.
   off under `prefers-reduced-motion`.
 - `img/appstore-badge.svg` is Apple's official badge artwork: don't restyle it.
 - The support email is a `mailto:` link, never visible text.
+- The policy's "This website" section covers Google Analytics and GitHub Pages. Update it if a tracker is
+  added, removed or moved. The app itself has no analytics, and the policy says so separately.
 - Keep the privacy policy in step with the app's App Privacy answers (Data Not Collected) and
   `App/Resources/PrivacyInfo.xcprivacy`. If the app ever collects anything, this page changes first.
 - `google4733d915db45d4de.html` and the `google-site-verification` meta tag are Search Console

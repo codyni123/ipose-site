@@ -17,6 +17,9 @@ under `/ipose-site/` and locally (`python3 -m http.server` from this folder); on
 uses absolute `/ipose-site/` paths.
 
 - The look is ipose's own (December 2026): a dark viewfinder, San Francisco, the app's own font (the system stack, nothing loaded; all six sites share it), and the app's green only for "right". One look, no light mode.
+- Colors come from `App/UI/Design.swift` in the app repo. `--ok` is the app's `ready` green, `#80d9a3`: on
+  "Better angle.", the camera's right-shot state, small marks and the closing section. Cues stay white until
+  the shot is right, then turn green, as in the app. Don't make them yellow.
 - The hero's slider scrubs `img/film/move/00–24.webp`, real frames of `coach.mp4` (13.1–14.5 s, then
   14.9–15.75 s, 660×880) from too high to just right.
 - Copy follows the app's voice: short, sentence case, lowercase "ipose", no em dashes. Only claim

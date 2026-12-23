@@ -16,10 +16,9 @@ Edit, commit, push `main`; Pages redeploys in about a minute. Paths are relative
 under `/ipose-site/` and locally (`python3 -m http.server` from this folder); only `404.html`
 uses absolute `/ipose-site/` paths.
 
-- The layout is the family's (Red 10, Cardful, Liar's Dice): sticky nav with "Get the app", a
-  statement beside a framed phone, staged tiles, one dark band, a screens rail, questions, a closing
-  badge. The colours are the app's: Paper in light mode, Graphite in dark (`style.css` tokens), the
-  system font, monochrome, and green only for "right".
+- The look is ipose's own (December 2026): a dark viewfinder, San Francisco, the app's own font (the system stack, nothing loaded; all six sites share it), and the app's green only for "right". One look, no light mode.
+- The hero's slider scrubs `img/film/move/00–24.webp`, real frames of `coach.mp4` (13.1–14.5 s, then
+  14.9–15.75 s, 660×880) from too high to just right.
 - Copy follows the app's voice: short, sentence case, lowercase "ipose", no em dashes. Only claim
   what the version on the App Store does, and give no totals of poses or framings (they date); what's
   free (43 poses, 16 framings, 13 shot ideas, 18 layouts, 3 picks a day) is fine. The questions are in `index.html` twice, on the
@@ -38,10 +37,8 @@ uses absolute `/ipose-site/` paths.
 - The words over the hero's film and in the first tile are the hand-over camera's own ("Hold the
   phone lower", "Hold still"): `App/Session/HandOver.swift`. Handed over, the camera takes three
   photos and draws no outline on the person; the outline and the two marks belong to the full guide.
-- Motion is small and plays once: the film, the hero's two floating cards, reveal on scroll, one short
-  scene per tile, the shot ideas easing into place, the corners on the before and after, and a lift under the pointer. The script adds
-  `.in` when something scrolls into view; the scenes are "Small motions" in `style.css`. All of it is
-  off under `prefers-reduced-motion`.
+- Motion is small: the slider moves the frames, sections ease in once (the script adds `.in`), and all
+  of it is off under `prefers-reduced-motion`.
 - `img/appstore-badge.svg` is Apple's official badge artwork: don't restyle it.
 - The support email is a `mailto:` link, never visible text.
 - The policy's "This website" section covers Google Analytics and GitHub Pages. Update it if a tracker is

@@ -6,6 +6,7 @@ hosted on GitHub Pages from `main`. Every page carries the Google Analytics tag 
 property (`G-VQZQWN9GX7`); copy it into the `<head>` of any new page.
 
 - Home: https://codyni123.github.io/ipose-site/ (App Store "Marketing URL")
+- Photo poses: https://codyni123.github.io/ipose-site/photo-poses/ (ten poses; the cues are the ones on the home page, so change both)
 - Support: https://codyni123.github.io/ipose-site/support/ (App Store "Support URL")
 - Privacy: https://codyni123.github.io/ipose-site/privacy/ (App Store "Privacy Policy URL", and the
   app's Profile and paywall links)

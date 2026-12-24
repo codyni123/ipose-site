@@ -10,9 +10,11 @@
 - Make a post: picks the best photos, the strongest first and the rest in the order they were taken.
 - Everything runs on the device: no account, no ads, no tracking, nothing uploaded.
 - Free with 43 poses, 16 framings, 13 shot ideas, 18 layouts and 3 photo picks a day; ipose Pro (yearly or monthly subscription) unlocks the rest.
+- Made by Cody Ni, independent developer (https://codyni123.github.io/). Not related to other apps called iPose or i-Pose.
 
 ## Pages
 
 - [Home](https://codyni123.github.io/ipose-site/): what ipose does
+- [Photo poses](https://codyni123.github.io/ipose-site/photo-poses/): ten easy poses with three cues each, and how to hold the phone
 - [Support](https://codyni123.github.io/ipose-site/support/): questions and contact
 - [Privacy policy](https://codyni123.github.io/ipose-site/privacy/): ipose collects no personal data
